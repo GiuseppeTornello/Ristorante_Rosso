@@ -13,9 +13,9 @@ The project was developed to experiment with website structure, styling, interac
 ## Project structure
 
 - `index.html` — homepage
-- `chi-siamo.html` — rooms
-- `menu.html` — restaurant
-- `contatti.html` — contact and booking information
+- `chi-siamo.html` — history of the restaurant
+- `menu.html` — menu
+- `contatti.html` — contacts
 - `css/css.css` — website styles
 - `js/script.js` — interactive functionality
 - `imm_ristorante/` — website images and visual assets
