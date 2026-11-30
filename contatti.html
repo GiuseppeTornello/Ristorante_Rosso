@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contatti — Ristorante Rosso</title>
+  <meta name="description" content="Contattaci o prenota un tavolo al Ristorante Rosso. Siamo in Via Esempio 123.">
+  <link rel="stylesheet" href="assets/css/css.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo.jpg" alt="Logo Ristorante Rosso" class="brand-logo">
+      <span class="brand-name">Ristorante Rosso</span>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Apri menu">☰</button>
+    <nav id="site-nav" class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="chi-siamo.html">Chi siamo</a></li>
+        <li><a href="contatti.html" class="active">Contatti</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="contact-hero">
+    <h1>Contattaci</h1>
+    <p class="lead">Siamo felici di accoglierti — prenota il tuo tavolo o scrivici per qualsiasi informazione</p>
+  </section>
+
+  <!-- INFO CARDS -->
+  <div class="contact-grid">
+
+    <div class="contact-card fade-up">
+      <h3>Indirizzo</h3>
+      <p>Via Esempio 123<br>Genova, GE 16100</p>
+    </div>
+
+    <div class="contact-card fade-up" style="transition-delay:0.08s">
+      <h3>Telefono</h3>
+      <p><a href="tel:+390123456789">+39 012 345 6789</a></p>
+    </div>
+
+    <div class="contact-card fade-up" style="transition-delay:0.16s">
+      <h3>Email</h3>
+      <p><a href="mailto:info@ristoranterosso.it">info@ristoranterosso.it</a></p>
+    </div>
+
+    <div class="contact-card fade-up" style="transition-delay:0.24s">
+      <h3>Orari</h3>
+      <p>Mar – Dom<br>12:30 – 15:00<br>19:00 – 23:00<br><em style="font-size:0.82rem;color:#6b7280">Lunedì chiuso</em></p>
+    </div>
+
+  </div>
+
+  <!-- MAPPA -->
+  <div class="map-wrap fade-up">
+    <iframe
+      src="https://www.google.com/maps?q=genova&output=embed"
+      loading="lazy"
+      title="Posizione Ristorante Rosso"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-brand-name">Ristorante Rosso</span>
+        <p>Tradizione italiana dal 2004.<br>Ogni piatto racconta una storia.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Link utili</h4>
+        <a href="menu.html">Menu</a>
+        <a href="chi-siamo.html">Chi siamo</a>
+        <a href="contatti.html">Contatti &amp; Orari</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contatti</h4>
+        <p>Via Esempio 123</p>
+        <p>+39 012 345 6789</p>
+        <p>info@ristoranterosso.it</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> Ristorante Rosso</span>
+      <span>Mar–Dom · 12:30–15:00 · 19:00–23:00</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/js.js"></script>
+</body>
+</html>
